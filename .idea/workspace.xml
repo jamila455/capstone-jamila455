@@ -4,13 +4,13 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f1f0b2f3-bd38-47ba-b42a-bc0db4497867" name="Default Changelist" comment="" />
+    <list default="true" id="4314ea39-1404-428f-a1e9-f90d4c0ab0c4" name="Default Changelist" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ProjectId" id="3DY3qDKkCqdfhv23SBUlLJsX4hl" />
+  <component name="ProjectId" id="3DaLNrzrPUpdGsBMgVaxw0duPn6" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -19,27 +19,42 @@
     <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
     <property name="android.sdk.path" value="$USER_HOME$/AppData/Local/Android/Sdk" />
     <property name="dart.analysis.tool.window.visible" value="false" />
+    <property name="io.flutter.reload.alreadyRun" value="true" />
     <property name="show.migrate.to.gradle.popup" value="false" />
+  </component>
+  <component name="RunManager">
+    <configuration name="main.dart" type="FlutterRunConfigurationType" factoryName="Flutter">
+      <option name="filePath" value="$PROJECT_DIR$/lib/main.dart" />
+      <method v="2" />
+    </configuration>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="f1f0b2f3-bd38-47ba-b42a-bc0db4497867" name="Default Changelist" comment="" />
-      <created>1778445371550</created>
+      <changelist id="4314ea39-1404-428f-a1e9-f90d4c0ab0c4" name="Default Changelist" comment="" />
+      <created>1778515202058</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1778445371550</updated>
+      <updated>1778515202058</updated>
     </task>
     <servers />
   </component>
   <component name="WindowStateProjectService">
-    <state x="94" y="0" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1778514253704">
+    <state width="1237" height="163" key="GridCell.Tab.0.bottom" timestamp="1778515949666">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state x="94" y="0" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1280.680@0.0.1280.680" timestamp="1778514253704" />
-    <state x="453" y="86" key="AndroidProcessChooserDialog" timestamp="1778514290199">
+    <state width="1237" height="163" key="GridCell.Tab.0.bottom/0.0.1280.680@0.0.1280.680" timestamp="1778515949666" />
+    <state width="1237" height="163" key="GridCell.Tab.0.center" timestamp="1778515949666">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state x="453" y="86" key="AndroidProcessChooserDialog/0.0.1280.680@0.0.1280.680" timestamp="1778514290199" />
+    <state width="1237" height="163" key="GridCell.Tab.0.center/0.0.1280.680@0.0.1280.680" timestamp="1778515949666" />
+    <state width="1237" height="163" key="GridCell.Tab.0.left" timestamp="1778515949666">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state width="1237" height="163" key="GridCell.Tab.0.left/0.0.1280.680@0.0.1280.680" timestamp="1778515949666" />
+    <state width="1237" height="163" key="GridCell.Tab.0.right" timestamp="1778515949666">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state width="1237" height="163" key="GridCell.Tab.0.right/0.0.1280.680@0.0.1280.680" timestamp="1778515949666" />
   </component>
 </project>
